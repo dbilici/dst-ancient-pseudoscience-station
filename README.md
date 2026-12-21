@@ -2,6 +2,8 @@
 
 Public Don't Starve Together mod that adds craftable Ancient Pseudoscience Station recipes and configurable Thulecite Fragment crafting.
 
+![Craftable Ancient Pseudoscience Station](workshop_preview.png)
+
 ## Status
 
 - Steam Workshop visibility: Public
